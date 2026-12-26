@@ -1,0 +1,29 @@
+main{flex-direction:row-reverse}
+aside{border-right:none;border-left:1px solid var(--line)}
+#add{position:absolute;bottom:56px;left:23px;font-size:1.06rem;border-radius:32px;box-shadow:0 4px 13px #1a253437;padding:16px 23px;margin:0;background:#102744;color:white}
+#add:hover{background:#1b4382}#add svg{color:#ffb07e;width:22px;height:22px}
+#notice{bottom:120px}
+#suggest .check{cursor:pointer;display:flex;align-items:center;gap:10px;background:#f2f5f9;border-radius:10px;padding:11px 12px;margin:7px 0;font-weight:500}
+#suggest .check:has(:checked){background:#ebf2ff;color:#184ab2}
+.check input{accent-color:#164dce;width:18px;height:18px;margin:0;flex:none}
+#suggest textarea{resize:vertical}#suggest button:disabled{opacity:.55;cursor:not-allowed}
+#suggest fieldset{padding:0;margin-top:17px;border:none}#suggest legend{font-weight:600;padding:0 0 3px}
+#here{border-left:4px solid #c35a27;background:#fff3e9}#here b{display:block}
+.idea{color:#fff;background:#ba4918;border-radius:50%}
+.swatch.labels{background:#e9edf6;color:#253f62}
+.swatch.labels svg{width:15px;height:15px}
+@media(max-width:540px){
+ .presets{right:8px;left:8px;justify-content:space-between;padding:4px;gap:0}
+ .presets button{font-size:.78rem;padding:6px 4px;line-height:1.15}
+ .tools{top:68px}
+}
+@media(min-width:821px) and (max-width:865px){.presets button{padding:6px}}
+#suggest .check{padding:8px 10px}
+#suggest fieldset{margin-top:10px}
+#suggest textarea{height:56px}
+#here{margin:10px 0}
+#suggest button{position:sticky;bottom:0}
+button[hidden]{display:none}
+#aboutLegend{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px 12px;margin:16px 0}
+@media(max-width:820px){#add{left:10px;bottom:60px;font-size:.9rem;padding:11px 16px}body.open #add{bottom:10px}body.open #scale,body.open .credit{display:none}#sheet{bottom:10px}#scale{bottom:14px}.credit{bottom:0;left:0;right:auto;font-size:.68rem}#notice{bottom:109px}body.open #notice{bottom:65px}}
+@media(max-width:485px){body.open #add{font-size:.8rem;padding:8px 9px;max-width:54%}#add svg{width:16px;height:16px}}

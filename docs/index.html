@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus Rest &amp; Shade · University of Arizona</title>
+<meta name="description" content="Explore benches, walkways and tree canopy on the University of Arizona campus in Tucson. Mark where you would add a seat or more shade.">
+<link rel="canonical" href="https://elham-alavy.github.io/campus-rest-shade/">
+<meta property="og:title" content="Campus Rest &amp; Shade">
+<meta property="og:description" content="Explore places to rest and suggest seating or shade on the University of Arizona campus in Tucson.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elham-alavy.github.io/campus-rest-shade/">
+<meta property="og:image" content="https://elham-alavy.github.io/campus-rest-shade/map-preview.png">
+<link rel="stylesheet" href="atlas.css">
+<link rel="stylesheet" href="share.css">
+<link rel="stylesheet" href="rest.css">
+<link rel="stylesheet" href="compare.css">
+<header>
+<svg class="brand" viewBox="0 0 48 44" fill="none" aria-hidden="true"><path d="M12 15a12 12 0 0124 0" fill="#ff9966"/><path d="M6 19h36v7H6zM3 31h42M9 31v8m30-8v8" stroke="white" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<h1>Campus Rest &amp; Shade</h1><span class="place" data-i="pin">University of Arizona · Tucson</span>
+<span class="grow"></span><button id="sources" data-i="info" aria-label="Data sources"><span>Data sources</span></button><button id="export" data-i="download" aria-label="Export data"><span>Export</span></button>
+<button id="about" data-i="search" aria-label="Search campus"><span>Search campus</span></button>
+</header>
+<main>
+<aside><nav><button id="overview">Overview</button><button id="explore">Explore</button><button id="compare">Compare</button><button id="notes">Field notes</button></nav><div id="panel"></div></aside>
+<section id="view" aria-label="Interactive campus map">
+<canvas id="map" tabindex="0" aria-label="Campus map. Drag or use arrow keys to pan, plus or minus to zoom. Use Explore to search and select a bench."></canvas>
+<div class="presets"><button id="core">Campus core</button><button id="capla">CAPLA</button><button id="ml">Modern Languages</button><button id="all">Full extent</button></div>
+<div class="tools"><div class="north">N<svg width="18" height="19" viewBox="0 0 18 19"><path d="M9 0 1 18 9 14" fill="#112740"/><path d="M9 0 17 18 9 14" fill="#8192a9"/></svg></div>
+<div><button id="zin" data-i="plus" aria-label="Zoom in"></button><button id="zout" data-i="minus" aria-label="Zoom out"></button></div>
+<button id="fit" data-i="focus" title="Reset map" aria-label="Reset map"></button>
+<button id="locate" data-i="gps" title="Find my location" aria-label="Find my location" aria-pressed="false"></button></div>
+<div id="accuracy" hidden role="status"></div>
+<div id="tip" hidden></div><div id="notice" role="status" hidden></div>
+<div class="actions"><button id="add" data-i="bench">Suggest a Bench Location</button>
+<button id="cool" data-i="shade">Suggest a Shade Improvement</button></div>
+<div id="scale"></div><div class="credit">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · USGS 3DEP</div>
+<button id="sheet" data-i="layers">Explore</button>
+</section>
+</main>
+<dialog id="modal"></dialog>
+<script src="map.js"></script><script src="cover.js"></script><script src="names.js"></script>
+<script src="uaSurvey.js"></script><script src="uaSurfaces.js"></script>
+<script src="compare.js"></script><script src="app.js"></script>
+</html>

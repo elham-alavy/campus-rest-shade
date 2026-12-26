@@ -1,0 +1,58 @@
+[hidden]{display:none!important}
+@media(min-width:821px){aside{width:clamp(340px,29vw,412px)}}
+.eyebrow{font-weight:700;color:#087569;font-size:.74rem;text-transform:uppercase;letter-spacing:.085em}
+.intro h2{font-size:1.65rem;line-height:1.13;margin:9px 0}
+.intro p,.siteNotes li{color:#40526a;font-size:.945rem}
+.intro{border-bottom:1px solid var(--line);padding-bottom:17px}
+.legendTitle{margin:13px 0 10px}
+.keyList{display:grid;gap:12px}
+.keyList>div{display:flex;gap:12px;align-items:flex-start;font-size:.94rem;line-height:1.28}
+.keyList small{display:block;margin-top:2px;line-height:1.32}
+.keyList .swatch{width:30px;height:30px;flex:none;margin-top:2px}
+.keyList svg{width:20px;height:20px}
+.swatch.shade,.swatch.field{background:#763cb4;color:white;border-radius:50%}
+.swatch.field{background:#087569}
+.siteNotes{border-top:1px solid var(--line);margin:18px 0 0;padding-top:15px}
+.siteNotes ul{padding-left:19px;margin:7px 0 15px}
+.siteNotes li{margin-bottom:6px;font-size:.9rem}
+.siteNotes li::marker{color:#087569}
+.privacy{padding:11px 13px;border-radius:8px;background:#eef6f4;margin-bottom:12px}
+.actions{position:absolute;left:21px;bottom:53px;display:flex;gap:10px;max-width:calc(100% - 42px)}
+body #view .actions button#add,body #view .actions #cool{position:static;max-width:none;font-size:1rem;border-radius:30px;padding:14px 21px;margin:0;line-height:1.22;box-shadow:0 3px 12px #14284340;color:white;background:#102744}
+body #view .actions #cool{background:#543385}
+body #view .actions button#add:hover{background:#1b4382}
+body #view .actions #cool:hover{background:#683aad}
+.actions #cool svg{color:#ebd5ff;height:22px;width:22px}
+.shading #here{background:#f4eefa;border-color:#763cb4}
+.shading #suggest button{background:#59358c}
+.shading .check input{accent-color:#763cb4}
+.shading #suggest .check:has(:checked){color:#543385;background:#f4eefa}
+#locate[aria-pressed=true]{background:#007c91;color:white}
+#accuracy{position:absolute;right:76px;top:246px;background:white;padding:8px 12px;border-radius:12px;font-size:.82rem;box-shadow:var(--shadow);pointer-events:none}
+#notice{z-index:2;pointer-events:none}
+@media(max-width:1060px){
+ body #view .actions button#add,body #view .actions #cool{padding:13px 15px;font-size:.9rem;gap:7px}
+}
+@media(max-width:820px){
+ .actions{bottom:65px;left:10px;right:10px;max-width:none;gap:7px}
+ body:not(.placing) .actions button{flex:1;text-wrap:balance}
+ body #view .actions button#add,body #view .actions #cool{padding:11px 9px;font-size:.85rem;gap:5px;border-radius:18px}
+ .actions #cool svg,#add svg{width:19px;height:19px}
+ body.open .actions{bottom:9px;right:137px}
+ body.open:not(.placing) .actions{display:none}
+ #sheet{bottom:10px;min-height:43px}
+ body.open #notice{bottom:68px}
+ #notice{bottom:134px}
+ #accuracy{right:58px;top:199px}
+ #suggest button{position:static}
+}
+@media(max-width:820px) and (max-height:715px){
+ body.open .tools{grid-template-columns:auto auto auto;top:58px}
+ body.open .tools>div:not(.north){display:flex}
+ body.open #accuracy{top:103px;right:11px}
+}
+@media(max-width:365px){
+ header{gap:0}
+ body #view .actions button#add,body #view .actions #cool{font-size:.79rem;padding:9px 6px}
+ .presets button{font-size:.72rem}
+}
